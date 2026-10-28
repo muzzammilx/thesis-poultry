@@ -1,0 +1,33 @@
+# Global configuration — single source of truth for Phase 1
+seed: 42
+
+paths:
+  raw: data/raw
+  interim: data/interim          # after de-duplication
+  processed: data/processed      # final splits
+  results: results
+
+datasets:
+  zenodo_main:
+    id: "4628934"
+    url: "https://zenodo.org/api/records/4628934"
+    role: train_indist_test
+  zenodo_pcr:
+    id: "5801834"
+    url: "https://zenodo.org/api/records/5801834"
+    role: highconf_test
+  mendeley_nigeria:
+    doi: "10.17632/8pnbzpt2k9.1"
+    url: "https://data.mendeley.com/datasets/8pnbzpt2k9/1"
+    role: cross_dataset_test_only   # NEVER used for training
+
+classes: [coccidiosis, salmonella, newcastle, healthy]
+
+dedupe:
+  hash: phash           # perceptual hash
+  hamming_threshold: 5  # <= this distance = near-duplicate
+
+split:
+  test_size: 0.15
+  val_size: 0.15        # of the remaining 85%
+  stratify: true        # preserve class balance

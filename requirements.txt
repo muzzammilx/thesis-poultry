@@ -1,0 +1,12 @@
+# Phase 1 (data prep) — minimal, Colab-friendly
+numpy>=1.26
+pandas>=2.1
+pillow>=10.2
+imagehash>=4.3.1
+scikit-learn>=1.4
+matplotlib>=3.8
+pyyaml>=6.0
+tqdm>=4.66
+requests>=2.31
+# Phase 2+ (added later): torch, torchvision, timm, torchattacks,
+#   adversarial-robustness-toolbox, imagecorruptions, xgboost, lightgbm

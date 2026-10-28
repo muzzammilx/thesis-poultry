@@ -1,0 +1,26 @@
+# Raw / intermediate data — never committed
+data/raw/
+data/interim/
+data/processed/
+
+# Bulky result artifacts
+results/eda/
+results/**/*.png
+*.pth
+*.pt
+
+# Manifests ARE committed (they define the splits) — force-allow them
+!results/manifest_raw.csv
+!results/manifest_dedup.csv
+!results/split_manifest.csv
+!results/dedup_dropped.csv
+
+# Keep placeholder files
+!**/.gitkeep
+
+# Python / env noise
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
+.DS_Store
