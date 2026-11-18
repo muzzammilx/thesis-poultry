@@ -1,4 +1,4 @@
-# Phase 1 (data prep) — minimal, Colab-friendly
+# Phase 1 — data prep
 numpy>=1.26
 pandas>=2.1
 pillow>=10.2
@@ -8,5 +8,8 @@ matplotlib>=3.8
 pyyaml>=6.0
 tqdm>=4.66
 requests>=2.31
-# Phase 2+ (added later): torch, torchvision, timm, torchattacks,
-#   adversarial-robustness-toolbox, imagecorruptions, xgboost, lightgbm
+
+# Phase 2 — baseline training (GPU runtime)
+torch>=2.2
+torchvision>=0.17
+timm>=1.0.3
