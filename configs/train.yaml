@@ -1,0 +1,26 @@
+# Phase 2 — baseline training hyperparameters.
+# Read alongside configs/default.yaml (which holds seed, paths, classes).
+
+img_size: 224            # all images resized to this square before the model
+batch_size: 32
+epochs: 30
+early_stop_patience: 6   # stop if val macro-F1 doesn't improve for N epochs
+lr: 0.0003               # AdamW learning rate (head + backbone fine-tune)
+weight_decay: 0.0001
+num_workers: 2
+label_smoothing: 0.05
+class_weighted_loss: true   # counteracts the Newcastle minority class
+freeze_backbone_epochs: 2   # warm up the new head before unfreezing the backbone
+
+# Four architectures to benchmark (timm model names).
+# Lightweight/deployable: MobileNetV3, EfficientNet-B0.
+# Reference heavy CNN: ResNet50.  Attention baseline: ViT-S.
+models:
+  mobilenetv3: mobilenetv3_large_100
+  efficientnet_b0: efficientnet_b0
+  resnet50: resnet50
+  vit_s: vit_small_patch16_224
+
+# ImageNet normalisation (all four are ImageNet-pretrained)
+norm_mean: [0.485, 0.456, 0.406]
+norm_std:  [0.229, 0.224, 0.225]
