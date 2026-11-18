@@ -66,22 +66,42 @@ def iter_images(root: Path):
 
 def infer_class(path: Path, classes: list[str]) -> str | None:
     """Infer the class label from any part of the file path (case-insensitive)."""
-    parts = [part.lower() for part in path.parts]
-    name = path.stem.lower()
-    # direct folder/name match
+    import re
+    words = set(re.findall(r'[a-z0-9]+', str(path).lower()))
+
+    # Direct folder/name match
     for c in classes:
-        cl = c.lower()
-        if cl in parts or cl in name:
+        if c.lower() in words:
             return c
-    # common aliases seen across these datasets
+
+    # Common aliases seen across these datasets
     aliases = {
-        "cocci": "coccidiosis", "coccidiosis": "coccidiosis",
-        "salmo": "salmonella", "salmonella": "salmonella",
-        "ncd": "newcastle", "newcastle": "newcastle", "new castle": "newcastle",
-        "healthy": "healthy", "health": "healthy", "normal": "healthy",
+        "cocci": "coccidiosis", "coccidiosis": "coccidiosis", "pcrcocci": "coccidiosis",
+        "salmo": "salmonella", "salmonella": "salmonella", "pcrsalmo": "salmonella",
+        "ncd": "newcastle", "newcastle": "newcastle", "pcrncd": "newcastle",
+        "healthy": "healthy", "health": "healthy", "normal": "healthy", "pcrhealthy": "healthy",
     }
-    hay = " ".join(parts + [name])
+
+    # Safeguard 'unhealthy' files from matching 'healthy'
+    if 'unhealthy' in words:
+        return None
+
     for key, val in aliases.items():
-        if key in hay and val in classes:
+        if key in words and val in classes:
+            return val
+    return None
+
+    for key, val in aliases.items():
+        if key in words and val in classes:
+            return val
+    return None
+
+    for key, val in aliases.items():
+        if key in words and val in classes:
+            return val
+    return None
+
+    for key, val in aliases.items():
+        if key in words and val in classes:
             return val
     return None
