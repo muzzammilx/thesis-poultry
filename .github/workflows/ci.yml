@@ -11,9 +11,9 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-      - name: Install deps
-        run: pip install -r requirements.txt
-      - name: Import check (package is importable)
-        run: python -c "import src.utils.common, src.data.inventory, src.data.split; print('imports ok')"
-      - name: Byte-compile all sources
+      - name: Install lightweight deps (smoke test only — no torch/timm)
+        run: pip install numpy pandas pillow scikit-learn pyyaml
+      - name: Byte-compile all sources (syntax check, incl. src/models)
         run: python -m compileall -q src
+      - name: Import Phase-1 modules (no heavy deps needed)
+        run: python -c "import src.utils.common, src.utils.metrics, src.data.inventory, src.data.split; print('imports ok')"
