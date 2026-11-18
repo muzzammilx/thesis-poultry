@@ -16,7 +16,6 @@ from pathlib import Path
 import pandas as pd
 from PIL import Image
 
-
 from src.utils.common import (
     tqdm,
     load_config, abspath, get_logger, iter_images, infer_class,
@@ -32,7 +31,7 @@ def build_manifest(raw_root: Path, classes: list[str]) -> pd.DataFrame:
         imgs = list(iter_images(ds_dir))
         log.info("%s: %d image files", ds_dir.name, len(imgs))
         for p in tqdm(imgs, desc=ds_dir.name[:20], leave=False):
-                        label = infer_class(p, classes)
+            label = infer_class(p, classes)
             # Mendeley Nigeria is a binary set (Healthy / Unhealthy) used only
             # for cross-dataset testing; map its "Unhealthy" folder explicitly
             # instead of leaving it unlabeled.
