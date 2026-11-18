@@ -1,0 +1,12 @@
+{
+  "model": "efficientnet_b0",
+  "timm_name": "efficientnet_b0",
+  "best_epoch": 21,
+  "best_val_macro_f1": 0.995967341093201,
+  "classes": [
+    "coccidiosis",
+    "salmonella",
+    "newcastle",
+    "healthy"
+  ]
+}

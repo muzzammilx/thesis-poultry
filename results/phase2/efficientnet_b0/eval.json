@@ -1,0 +1,99 @@
+{
+  "model": "efficientnet_b0",
+  "timm_name": "efficientnet_b0",
+  "best_epoch": 21,
+  "test_indist": {
+    "accuracy": 0.9846153846153847,
+    "macro_f1": 0.978792400754174,
+    "per_class_recall": {
+      "coccidiosis": 0.9932432432432432,
+      "salmonella": 0.9904761904761905,
+      "newcastle": 0.9642857142857143,
+      "healthy": 0.974025974025974
+    },
+    "confusion_matrix": [
+      [
+        294,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        312,
+        0,
+        3
+      ],
+      [
+        1,
+        0,
+        54,
+        1
+      ],
+      [
+        1,
+        5,
+        2,
+        300
+      ]
+    ],
+    "n": 975
+  },
+  "test_highconf": {
+    "accuracy": 0.8016393442622951,
+    "macro_f1": 0.8090451564744111,
+    "per_class_recall": {
+      "coccidiosis": 0.7292225201072386,
+      "salmonella": 0.9421965317919075,
+      "newcastle": 0.8978494623655914,
+      "healthy": 0.6761904761904762
+    },
+    "confusion_matrix": [
+      [
+        272,
+        28,
+        12,
+        61
+      ],
+      [
+        0,
+        326,
+        1,
+        19
+      ],
+      [
+        2,
+        3,
+        167,
+        14
+      ],
+      [
+        8,
+        87,
+        7,
+        213
+      ]
+    ],
+    "n": 1220
+  },
+  "test_crossdataset": {
+    "accuracy": 0.5681125932149984,
+    "macro_f1": 0.5674271483153566,
+    "per_class_recall": {
+      "healthy": 0.48768663951910024,
+      "unhealthy": 0.6631530705774519
+    },
+    "confusion_matrix": [
+      [
+        2515,
+        2642
+      ],
+      [
+        1470,
+        2894
+      ]
+    ],
+    "n": 9521,
+    "roc_auc": 0.6101579736334104
+  }
+}
