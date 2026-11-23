@@ -25,3 +25,9 @@ __pycache__/
 .env
 .DS_Store
 references/pdfs/
+
+# large local artifacts
+thesis_cache.tar
+thesis-*.zip
+results/split_manifest_cached.csv
+*.tar

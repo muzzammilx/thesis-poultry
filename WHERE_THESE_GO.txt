@@ -1,0 +1,11 @@
+Sprint 3 (COMPLETE) — replaces the earlier partial Sprint 3 build. Place in repo:
+  src/attacks/__init__.py            (new, empty)
+  src/attacks/common.py              (new — shared: [0,1]-wrapped model loader)
+  src/attacks/run_attacks.py         (white-box: FGSM, PGD, AutoAttack, +C&W)
+  src/attacks/blackbox.py            (NEW — transfer matrix + Square query attack)
+  src/attacks/patch.py               (NEW — simulated EOT adversarial patch)
+  src/attacks/corruptions.py         (natural corruptions)
+  src/attacks/vulnerability_profile.py (NEW — consolidates everything into one table)
+  notebooks/phase3_attacks.ipynb     (full run order)
+pip install torchattacks>=3.5.1  (notebook does this).
+Run notebook; CHECK THE CLEAN SELF-CHECK in section 1 before trusting any numbers.
