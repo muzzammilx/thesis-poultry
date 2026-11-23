@@ -1,0 +1,13 @@
+{
+  "model": "resnet50",
+  "timm_name": "resnet50",
+  "seed": 101,
+  "best_epoch": 8,
+  "best_val_macro_f1": 0.9893125838009683,
+  "classes": [
+    "coccidiosis",
+    "salmonella",
+    "newcastle",
+    "healthy"
+  ]
+}

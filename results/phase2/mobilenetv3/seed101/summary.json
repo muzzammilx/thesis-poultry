@@ -1,0 +1,13 @@
+{
+  "model": "mobilenetv3",
+  "timm_name": "mobilenetv3_large_100",
+  "seed": 101,
+  "best_epoch": 8,
+  "best_val_macro_f1": 0.9866781684268932,
+  "classes": [
+    "coccidiosis",
+    "salmonella",
+    "newcastle",
+    "healthy"
+  ]
+}

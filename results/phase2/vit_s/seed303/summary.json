@@ -1,0 +1,13 @@
+{
+  "model": "vit_s",
+  "timm_name": "vit_small_patch16_224",
+  "seed": 303,
+  "best_epoch": 7,
+  "best_val_macro_f1": 0.9800292211137577,
+  "classes": [
+    "coccidiosis",
+    "salmonella",
+    "newcastle",
+    "healthy"
+  ]
+}

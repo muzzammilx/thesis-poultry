@@ -1,0 +1,5 @@
+model,n_seeds,indist_acc_mean,indist_acc_std,indist_macroF1_mean,indist_macroF1_std,highconf_acc_mean,highconf_acc_std,highconf_macroF1_mean,highconf_macroF1_std,crossdataset_acc_mean,crossdataset_acc_std,crossdataset_AUC_mean,crossdataset_AUC_std
+mobilenetv3,3,0.9822,0.0053,0.9777,0.0049,0.7585,0.0369,0.7639,0.0383,0.5235,0.0085,0.5931,0.0475
+efficientnet_b0,3,0.9802,0.0053,0.9714,0.0095,0.7552,0.0144,0.761,0.0148,0.4916,0.0055,0.6242,0.0171
+resnet50,3,0.974,0.0066,0.9618,0.0102,0.7361,0.0258,0.7323,0.0308,0.4688,0.0071,0.5422,0.0293
+vit_s,3,0.9774,0.0074,0.9698,0.0102,0.7306,0.0613,0.7463,0.053,0.5126,0.0233,0.5911,0.0667
