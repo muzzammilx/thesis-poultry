@@ -1,0 +1,14 @@
+model,split,attack,eps,robust_acc,ASR
+mobilenetv3,test_indist,clean,0,0.9805128205128205,0.0
+mobilenetv3,test_indist,FGSM,1,0.23076923076923078,0.7646443514644351
+mobilenetv3,test_indist,PGD,1,0.0,1.0
+mobilenetv3,test_indist,AutoAttack,1,0.0,1.0
+mobilenetv3,test_indist,FGSM,2,0.39282051282051283,0.5993723849372385
+mobilenetv3,test_indist,PGD,2,0.0,1.0
+mobilenetv3,test_indist,AutoAttack,2,0.0,1.0
+mobilenetv3,test_indist,FGSM,4,0.638974358974359,0.35564853556485354
+mobilenetv3,test_indist,PGD,4,0.0,1.0
+mobilenetv3,test_indist,AutoAttack,4,0.0,1.0
+mobilenetv3,test_indist,FGSM,8,0.19794871794871796,0.8002092050209205
+mobilenetv3,test_indist,PGD,8,0.018461538461538463,0.9811715481171548
+mobilenetv3,test_indist,AutoAttack,8,0.0,1.0
