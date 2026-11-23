@@ -78,3 +78,10 @@ class PoultryDataset(Dataset):
             img = self.transform(img)
         target = self.class_map[row.label]
         return img, target
+
+
+def clean01_transform(img_size):
+    """Images in [0,1] with NO normalization — for adversarial attacks, which
+    must perturb in pixel space. Normalization happens inside the wrapped model."""
+    from torchvision import transforms
+    return transforms.Compose([transforms.Resize((img_size, img_size)), transforms.ToTensor()])
