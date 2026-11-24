@@ -1,0 +1,2 @@
+model,attack,patch_frac,patch_px,clean_acc,patched_acc,acc_drop
+resnet50,adv_patch,0.08,63,0.9733333333333334,0.057435897435897436,0.915897435897436

@@ -1,0 +1,2 @@
+model,attack,patch_frac,patch_px,clean_acc,patched_acc,acc_drop
+mobilenetv3,adv_patch,0.08,63,0.9805128205128205,0.25094017094017096,0.7295726495726496

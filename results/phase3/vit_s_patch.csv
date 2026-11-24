@@ -1,0 +1,2 @@
+model,attack,patch_frac,patch_px,clean_acc,patched_acc,acc_drop
+vit_s,adv_patch,0.08,63,0.9815384615384616,0.10803418803418803,0.8735042735042735

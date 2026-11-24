@@ -1,0 +1,2 @@
+model,attack,patch_frac,patch_px,clean_acc,patched_acc,acc_drop
+efficientnet_b0,adv_patch,0.08,63,0.9846153846153847,0.24512820512820513,0.7394871794871796

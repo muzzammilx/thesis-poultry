@@ -1,0 +1,17 @@
+surrogate,target,eps,robust_acc,type
+mobilenetv3,mobilenetv3,8,0.015384615384615385,white-box
+mobilenetv3,efficientnet_b0,8,0.8707692307692307,transfer
+mobilenetv3,resnet50,8,0.9384615384615385,transfer
+mobilenetv3,vit_s,8,0.9753846153846154,transfer
+efficientnet_b0,mobilenetv3,8,0.7835897435897435,transfer
+efficientnet_b0,efficientnet_b0,8,0.0,white-box
+efficientnet_b0,resnet50,8,0.9271794871794872,transfer
+efficientnet_b0,vit_s,8,0.9753846153846154,transfer
+resnet50,mobilenetv3,8,0.8994871794871795,transfer
+resnet50,efficientnet_b0,8,0.9446153846153846,transfer
+resnet50,resnet50,8,0.0,white-box
+resnet50,vit_s,8,0.9753846153846154,transfer
+vit_s,mobilenetv3,8,0.7876923076923077,transfer
+vit_s,efficientnet_b0,8,0.9087179487179488,transfer
+vit_s,resnet50,8,0.8953846153846153,transfer
+vit_s,vit_s,8,0.0,white-box

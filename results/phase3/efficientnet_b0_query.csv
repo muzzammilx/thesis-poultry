@@ -1,0 +1,2 @@
+model,attack,eps,n_queries,robust_acc
+efficientnet_b0,Square_query,8,2000,0.0010256410256410256

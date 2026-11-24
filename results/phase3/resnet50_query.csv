@@ -1,0 +1,2 @@
+model,attack,eps,n_queries,robust_acc
+resnet50,Square_query,8,2000,0.015384615384615385
