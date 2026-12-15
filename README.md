@@ -49,3 +49,16 @@ Raw data is **not** committed. Each `download` run reconstructs `data/raw/`.
 
 All scripts honour a global seed (`configs/default.yaml`). Standard open-source
 implementations are used for attacks and defences; code is released on completion.
+
+
+## Contributors
+
+This repository is the implementation of the Advanced Artificial Intelligence course project, built on Thesis 1 (MS Data Science) of Muzzammil Muhammad Saleem.
+
+| Contributor | Contribution |
+|---|---|
+| **Kiran** ([@KiranKhann](https://github.com/KiranKhann)) | Engineering: data pipeline (inventory, perceptual-hash de-duplication, stratified splits, leakage assertions, resize cache), training and evaluation code, attack and corruption suites |
+| **Muzzammil Muhammad Saleem** ([@muzzammilx](https://github.com/muzzammilx)) | Research framing: literature review, threat model, attack harness, interpretation of results, Thesis 1 defence |
+| **Both** | Experimental design decisions, running seeds and attacks, results analysis, course report |
+
+**Note on commit history:** only one author had a Google Colab Pro subscription, so both authors worked in a single shared Colab Pro workspace. All code was run and pushed from that one account, so the commit history shows a single committer and does not reflect the split of work above.
